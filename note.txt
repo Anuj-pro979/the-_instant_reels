@@ -1,0 +1,6 @@
+mobile-nav the icons are not visible in mobile view 
+login.html should be the first page i mean index.html but we named it reverce so if user whant to use anything they need to login if login exist continue if not redirect ot login.html get login
+and in index.html we need to add profile drop down optiion to logout and and profile page navigaation and when user clcik book now first they need to be redirected to the booknow.html page wich is not created rather than popup
+
+
+
